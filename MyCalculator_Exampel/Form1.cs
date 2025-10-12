@@ -33,11 +33,19 @@ namespace MyCalculator_Exampel
 
         private void M_Click(object sender, EventArgs e)
         {
+            int Minus = calculate.Minus(int.Parse(TXTNumber.Value.ToString()), int.Parse(TXTNumber2.Value.ToString()));
+            MessageBox.Show("minus is:" + Minus);
         }
 
         private void Plus_Click(object sender, EventArgs e)
         {
-            if (ValidateInputs()) { }
+            if (ValidateInputs())
+            {
+
+                int sum = calculate.Plus((int)TXTNumber.Value, (int)TXTNumber2.Value);
+                MessageBox.Show("Sum is:" + sum);
+            }
+
         }
 
         bool ValidateInputs()
@@ -65,12 +73,18 @@ namespace MyCalculator_Exampel
 
         private void btnMultipel_Click(object sender, EventArgs e)
         {
-            if (ValidateInputs()) { }
+            if (ValidateInputs()) {
+                int multiple = calculate.MultiPle((int)TXTNumber.Value, (int)TXTNumber2.Value);
+                MessageBox.Show("multiple is:" + multiple);
+            }
         }
 
         private void btnDivide_Click(object sender, EventArgs e)
         {
-            if (ValidateInputs()) { }
+            if (ValidateInputs()) {
+                int divide = calculate.Divide((int)TXTNumber.Value, (int)TXTNumber2.Value);
+                MessageBox.Show("multiple is:" + divide);
+            }
         }
     }
 }
