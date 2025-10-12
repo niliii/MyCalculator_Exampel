@@ -32,10 +32,10 @@
             this.label2 = new System.Windows.Forms.Label();
             this.TXTNumber = new System.Windows.Forms.NumericUpDown();
             this.TXTNumber2 = new System.Windows.Forms.NumericUpDown();
-            this.Plus = new System.Windows.Forms.Button();
-            this.M = new System.Windows.Forms.Button();
-            this.button3 = new System.Windows.Forms.Button();
-            this.button1 = new System.Windows.Forms.Button();
+            this.btnPlus = new System.Windows.Forms.Button();
+            this.btnMinus = new System.Windows.Forms.Button();
+            this.btnMultipel = new System.Windows.Forms.Button();
+            this.btnDivide = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.TXTNumber)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.TXTNumber2)).BeginInit();
             this.SuspendLayout();
@@ -73,52 +73,55 @@
             this.TXTNumber2.Size = new System.Drawing.Size(274, 23);
             this.TXTNumber2.TabIndex = 3;
             // 
-            // Plus
+            // btnPlus
             // 
-            this.Plus.Location = new System.Drawing.Point(12, 125);
-            this.Plus.Name = "Plus";
-            this.Plus.Size = new System.Drawing.Size(56, 32);
-            this.Plus.TabIndex = 4;
-            this.Plus.Text = "+";
-            this.Plus.UseVisualStyleBackColor = true;
+            this.btnPlus.Location = new System.Drawing.Point(12, 125);
+            this.btnPlus.Name = "btnPlus";
+            this.btnPlus.Size = new System.Drawing.Size(56, 32);
+            this.btnPlus.TabIndex = 4;
+            this.btnPlus.Text = "+";
+            this.btnPlus.UseVisualStyleBackColor = true;
+            this.btnPlus.Click += new System.EventHandler(this.Plus_Click);
             // 
-            // M
+            // btnMinus
             // 
-            this.M.Location = new System.Drawing.Point(93, 125);
-            this.M.Name = "M";
-            this.M.Size = new System.Drawing.Size(56, 32);
-            this.M.TabIndex = 5;
-            this.M.Text = "-";
-            this.M.UseVisualStyleBackColor = true;
-            this.M.Click += new System.EventHandler(this.M_Click);
+            this.btnMinus.Location = new System.Drawing.Point(93, 125);
+            this.btnMinus.Name = "btnMinus";
+            this.btnMinus.Size = new System.Drawing.Size(56, 32);
+            this.btnMinus.TabIndex = 5;
+            this.btnMinus.Text = "-";
+            this.btnMinus.UseVisualStyleBackColor = true;
+            this.btnMinus.Click += new System.EventHandler(this.M_Click);
             // 
-            // button3
+            // btnMultipel
             // 
-            this.button3.Location = new System.Drawing.Point(174, 125);
-            this.button3.Name = "button3";
-            this.button3.Size = new System.Drawing.Size(56, 32);
-            this.button3.TabIndex = 6;
-            this.button3.Text = "*";
-            this.button3.UseVisualStyleBackColor = true;
+            this.btnMultipel.Location = new System.Drawing.Point(174, 125);
+            this.btnMultipel.Name = "btnMultipel";
+            this.btnMultipel.Size = new System.Drawing.Size(56, 32);
+            this.btnMultipel.TabIndex = 6;
+            this.btnMultipel.Text = "*";
+            this.btnMultipel.UseVisualStyleBackColor = true;
+            this.btnMultipel.Click += new System.EventHandler(this.btnMultipel_Click);
             // 
-            // button1
+            // btnDivide
             // 
-            this.button1.Location = new System.Drawing.Point(255, 125);
-            this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(56, 32);
-            this.button1.TabIndex = 7;
-            this.button1.Text = "/";
-            this.button1.UseVisualStyleBackColor = true;
+            this.btnDivide.Location = new System.Drawing.Point(255, 125);
+            this.btnDivide.Name = "btnDivide";
+            this.btnDivide.Size = new System.Drawing.Size(56, 32);
+            this.btnDivide.TabIndex = 7;
+            this.btnDivide.Text = "/";
+            this.btnDivide.UseVisualStyleBackColor = true;
+            this.btnDivide.Click += new System.EventHandler(this.btnDivide_Click);
             // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(355, 490);
-            this.Controls.Add(this.button1);
-            this.Controls.Add(this.button3);
-            this.Controls.Add(this.M);
-            this.Controls.Add(this.Plus);
+            this.Controls.Add(this.btnDivide);
+            this.Controls.Add(this.btnMultipel);
+            this.Controls.Add(this.btnMinus);
+            this.Controls.Add(this.btnPlus);
             this.Controls.Add(this.TXTNumber2);
             this.Controls.Add(this.TXTNumber);
             this.Controls.Add(this.label2);
@@ -143,10 +146,10 @@
         private System.Windows.Forms.Label label2;
         private System.Windows.Forms.NumericUpDown TXTNumber;
         private System.Windows.Forms.NumericUpDown TXTNumber2;
-        private System.Windows.Forms.Button Plus;
-        private System.Windows.Forms.Button M;
-        private System.Windows.Forms.Button button3;
-        private System.Windows.Forms.Button button1;
+        private System.Windows.Forms.Button btnPlus;
+        private System.Windows.Forms.Button btnMinus;
+        private System.Windows.Forms.Button btnMultipel;
+        private System.Windows.Forms.Button btnDivide;
     }
 }
 

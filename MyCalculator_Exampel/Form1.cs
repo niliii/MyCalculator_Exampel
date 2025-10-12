@@ -12,13 +12,17 @@ namespace MyCalculator_Exampel
 {
     public partial class Form1 : Form
     {
+        ICalculate calculate;
         public Form1()
         {
             InitializeComponent();
+            calculate = new Calculate();
         }
 
         private void Form1_Load(object sender, EventArgs e)
+
         {
+
 
         }
 
@@ -29,7 +33,44 @@ namespace MyCalculator_Exampel
 
         private void M_Click(object sender, EventArgs e)
         {
+        }
 
+        private void Plus_Click(object sender, EventArgs e)
+        {
+            if (ValidateInputs()) { }
+        }
+
+        bool ValidateInputs()
+        {
+            bool isvalid = true;
+
+            if (TXTNumber.Value == 0)
+            {
+                isvalid = false;
+                MessageBox.Show("لطفا عدد اول را وارد کنید");
+
+
+            }
+            else
+            {
+                if (TXTNumber2.Value == 0)
+                {
+                    isvalid = false;
+                    MessageBox.Show("لطفا عدد 2 را وارد کنید");
+
+                }
+            }
+            return isvalid;
+        }
+
+        private void btnMultipel_Click(object sender, EventArgs e)
+        {
+            if (ValidateInputs()) { }
+        }
+
+        private void btnDivide_Click(object sender, EventArgs e)
+        {
+            if (ValidateInputs()) { }
         }
     }
 }

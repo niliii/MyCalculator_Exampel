@@ -10,7 +10,7 @@ namespace MyCalculator_Exampel
     {
         int Plus(int number1, int number2);
         int Minus(int number1, int number2);
-        int MultiPle(int number1, int number2);
+        int MultiPle    (int number1, int number2);
         int Divide(int number1, int number2);
     }
 }
